@@ -1,0 +1,7 @@
+jupyter
+numpy
+scipy
+matplotlib
+networkx
+scikit-learn
+# Add topology-specific libraries if used (e.g., ripser, persim, giotto-tda, trimesh)
