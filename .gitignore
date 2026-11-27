@@ -1,12 +1,9 @@
-# Jupyter Notebook checkpoints
 .ipynb_checkpoints/
-
-# Python cache & virtual environments
 __pycache__/
 *.py[cod]
+*.egg-info/
+build/
+dist/
 venv/
-.env/
-
-# OS generated files
+.env
 .DS_Store
-Thumbs.db
